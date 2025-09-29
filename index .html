@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Dierbaarste Antonette ❤️🌷</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef7);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff4d6d;
+      font-size: 20px;
+      animation: floatHearts 6s linear infinite;
+    }
+
+    @keyframes floatHearts {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-800px) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(5px);
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 600px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      animation: fadeIn 2s ease-in-out forwards;
+      text-align: center;
+    }
+
+    .card h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #d6336c;
+    }
+
+    .card p {
+      font-size: 1.1em;
+      color: #333;
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+
+    .signature {
+      font-weight: bold;
+      margin-top: 15px;
+      font-size: 1.2em;
+      color: #ff4d6d;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px);}
+      100% { opacity: 1; transform: translateY(0);}
+    }
+
+    .tulips {
+      font-size: 1.5em;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    for (let i = 0; i < 20; i++) {
+      let heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 5) + 's';
+      heart.style.fontSize = (15 + Math.random() * 25) + 'px';
+      heart.style.opacity = Math.random();
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <div class="card">
+    <div class="tulips">🌷🌷🌷</div>
+    <h1>To My Dierbaarste Antonette 🌷❤️</h1>
+    <p>
+I love you so much baby ❤️ every single part of you. Every time you tell me how you feel, it just makes me want to hold you even tighter, even from far away. Baby, I know we’re in a long distance, but every day you’re with me in my heart, in my mind, and in everything I do. ❤️
+
+And I know I've said this before but I'll say it again, you’re my peace, my smile, my home, my everything. You’ve given me a reason to believe in love again and I’ll never stop being grateful for you. Even when you’re quiet or emotional, I never think less of you, I just want to protect you more, to show you you’ll never lose me.
+
+I’m yours, forever and always baby ❤️ till the day my head rests when I die I’ll still be loving you. Thank you for being my person, my everything, and for loving me the way you do.
+
+Ek is lief vir jou meer as woorde kan sê 🤍
+    </p>
+    <div class="signature">Shiveshan ❤️</div>
+  </div>
+</body>
+</html>
